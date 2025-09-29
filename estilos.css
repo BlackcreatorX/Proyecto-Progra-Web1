@@ -1,0 +1,164 @@
+/* ===== Reset básico ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Fondo general ===== */
+body {
+    background: #0d0d0d url("imagenes/fondo-textura.png") repeat;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+/* ===== Tablas generales ===== */
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: rgba(20, 20, 20, 0.95);
+    box-shadow: 0 0 25px rgba(0,0,0,0.7);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+td, th {
+    border: 1px solid #444;
+    padding: 12px;
+    text-align: center;
+}
+
+/* ===== Encabezado / Menú ===== */
+thead {
+    background: linear-gradient(90deg, #2c2c2c, #1a1a1a);
+    font-family: "Orbitron", sans-serif; /* Fuente gamer futurista */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+thead th a {
+    color: #ffcc00;
+    text-decoration: none;
+    display: block;
+    padding: 14px;
+    transition: all 0.3s ease;
+}
+
+thead th a:hover {
+    background-color: #333;
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffcc00;
+}
+
+/* ===== Página de inicio ===== */
+tbody h1 {
+    margin: 20px 0;
+    color: #ffcc00;
+    font-family: "Merriweather", serif; /* toque literario */
+    font-size: 28px;
+    text-shadow: 0 0 12px rgba(255, 204, 0, 0.6);
+}
+
+tbody p {
+    color: #dcdcdc;
+    font-size: 17px;
+    padding: 0 15px;
+    text-align: justify;
+}
+
+/* ===== Galería ===== */
+img {
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255,204,0,0.6);
+}
+
+tbody p {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #bbb;
+}
+
+/* ===== Formulario ===== */
+form {
+    text-align: left;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin: 8px 0 4px;
+    color: #ffcc00;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background: #111;
+    color: #fff;
+}
+
+input[type="radio"] {
+    margin-right: 6px;
+}
+
+input[type="submit"] {
+    background-color: #ffcc00;
+    color: #111;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #ffaa00;
+    color: #fff;
+    text-shadow: 0 0 8px black;
+}
+
+/* ===== Multimedia ===== */
+.media-row {
+    text-align: center;
+}
+
+.media-video, 
+.media-audio {
+    padding: 20px;
+    vertical-align: middle;
+}
+
+.media-video iframe {
+    width: 420px;
+    height: 240px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.8);
+}
+
+.media-audio audio {
+    width: 300px;
+    filter: drop-shadow(0 0 6px rgba(255,204,0,0.4));
+}
